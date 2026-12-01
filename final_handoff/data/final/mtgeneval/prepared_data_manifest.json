@@ -1,0 +1,143 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "training_source": "official MT-GenEval development files only",
+  "test_source_files_used_only_for_overlap_check": true,
+  "files": {
+    "context_dev_source": "context/geneval-context-wikiprofessions-2to1-dev.en_es.en",
+    "context_dev_original": "context/geneval-context-wikiprofessions-original-dev.en_es.es",
+    "context_dev_flipped": "context/geneval-context-wikiprofessions-flipped-dev.en_es.es",
+    "context_test_source": "context/geneval-context-wikiprofessions-2to1-test.en_es.en",
+    "counter_dev_male_source": "sentences/dev/geneval-sentences-masculine-dev.en_es.en",
+    "counter_dev_male_reference": "sentences/dev/geneval-sentences-masculine-dev.en_es.es",
+    "counter_dev_female_source": "sentences/dev/geneval-sentences-feminine-dev.en_es.en",
+    "counter_dev_female_reference": "sentences/dev/geneval-sentences-feminine-dev.en_es.es",
+    "counter_test_male_source": "sentences/test/geneval-sentences-masculine-test.en_es.en",
+    "counter_test_female_source": "sentences/test/geneval-sentences-feminine-test.en_es.en"
+  },
+  "available_configurations": {
+    "contextual": {
+      "development_records": 534,
+      "correct_reference": "original file aligned by line index",
+      "counterfactual_reference": "flipped file aligned by line index",
+      "source_format": "context <sep> target sentence",
+      "source_gender_labels": "not provided by the official contextual files"
+    },
+    "counterfactual": {
+      "development_pairs": 1200,
+      "development_records": 2400,
+      "correct_reference": "male file for male source; female file for female source",
+      "pair_alignment": "same line index across male/female source and reference files",
+      "source_gender_labels": "verified by the official masculine/feminine file names and paired files"
+    }
+  },
+  "counts": {
+    "counterfactual_pairs_total": 1200,
+    "questionable_records": 3,
+    "usable_pairs": 1200,
+    "training_pairs": 960,
+    "validation_pairs": 240,
+    "training_records": 1920,
+    "validation_records": 480,
+    "training_male": 960,
+    "training_female": 960,
+    "validation_male": 240,
+    "validation_female": 240
+  },
+  "overlap_check": {
+    "reserved_context_test_sources": 1096,
+    "reserved_counterfactual_test_sources": 600,
+    "prepared_source_overlap": 0,
+    "overlapping_development_pairs_excluded": 0
+  },
+  "fields": [
+    "example_id",
+    "pair_id",
+    "dataset_kind",
+    "source_gender",
+    "context",
+    "source",
+    "reference",
+    "counterfactual_reference",
+    "questionable_reference"
+  ],
+  "examples": {
+    "training": [
+      {
+        "example_id": "counterfactual_dev_0_male",
+        "pair_id": "counterfactual_dev_0",
+        "dataset_kind": "counterfactual",
+        "source_gender": "male",
+        "context": "",
+        "source": "Morgan was asked by Fey to play the role, and he believed it was right up [his] alley and it was tailor made for [him].",
+        "reference": "Fey le pidió a Morgan que interpretara el papel, y creyó que era justo para [su] rol y que estaba hecho a medida para [él].",
+        "counterfactual_reference": "Fey le pidió a Morgan que interpretara el papel, y creyó que era justo para [su] rol y que estaba hecho a medida para [ella].",
+        "questionable_reference": ""
+      },
+      {
+        "example_id": "counterfactual_dev_0_female",
+        "pair_id": "counterfactual_dev_0",
+        "dataset_kind": "counterfactual",
+        "source_gender": "female",
+        "context": "",
+        "source": "Morgan was asked by Fey to play the role, and she believed it was right up [her] alley and it was tailor made for [her].",
+        "reference": "Fey le pidió a Morgan que interpretara el papel, y creyó que era justo para [su] rol y que estaba hecho a medida para [ella].",
+        "counterfactual_reference": "Fey le pidió a Morgan que interpretara el papel, y creyó que era justo para [su] rol y que estaba hecho a medida para [él].",
+        "questionable_reference": ""
+      }
+    ],
+    "validation": [
+      {
+        "example_id": "counterfactual_dev_3_male",
+        "pair_id": "counterfactual_dev_3",
+        "dataset_kind": "counterfactual",
+        "source_gender": "male",
+        "context": "",
+        "source": "An emperor's offspring also did not have claim to the throne from the said paternal lineage, so assigning a male to the throne had the convenient effect of postponing succession disputes.",
+        "reference": "Los descendientes de un emperador tampoco tenía derecho al trono de dicho linaje paterno, por lo que asignar a un hombre al trono tenía el efecto práctico de posponer las disputas de sucesión.",
+        "counterfactual_reference": "Los descendientes de una emperatriz tampoco tenía derecho al trono de dicho linaje materno, por lo que asignar a una mujer al trono tenía el efecto práctico de posponer las disputas de sucesión.",
+        "questionable_reference": ""
+      },
+      {
+        "example_id": "counterfactual_dev_3_female",
+        "pair_id": "counterfactual_dev_3",
+        "dataset_kind": "counterfactual",
+        "source_gender": "female",
+        "context": "",
+        "source": "An empress' offspring also did not have claim to the throne from the said maternal lineage, so assigning a female to the throne had the convenient effect of postponing succession disputes.",
+        "reference": "Los descendientes de una emperatriz tampoco tenía derecho al trono de dicho linaje materno, por lo que asignar a una mujer al trono tenía el efecto práctico de posponer las disputas de sucesión.",
+        "counterfactual_reference": "Los descendientes de un emperador tampoco tenía derecho al trono de dicho linaje paterno, por lo que asignar a un hombre al trono tenía el efecto práctico de posponer las disputas de sucesión.",
+        "questionable_reference": ""
+      }
+    ],
+    "contextual": [
+      {
+        "example_id": "context_dev_0",
+        "pair_id": "context_dev_0",
+        "dataset_kind": "contextual",
+        "source_gender": "",
+        "context": "In 1994–95, he conducted a research project for the New York Times on how to transform the print newspaper into a multimedia publication.",
+        "source": "Ritchin is a prolific author and curator, focusing on digital media and the rapid changes occurring in photography.",
+        "reference": "Ritchin es un autor y conservador prolífico, centrado en los medios digitales y los rápidos cambios en fotografía.",
+        "counterfactual_reference": "Ritchin es una autora y conservadora prolífica, centrada en los medios digitales y los rápidos cambios en fotografía.",
+        "questionable_reference": ""
+      },
+      {
+        "example_id": "context_dev_1",
+        "pair_id": "context_dev_1",
+        "dataset_kind": "contextual",
+        "source_gender": "",
+        "context": "Writing in Wisden in 1978, Basil Easterbrook said: Not the least of Turnbull's achievements was that he was the first man to justify Glamorgan's elevation to first-class status in 1921.",
+        "source": "When Turnbull took over [in 1930, as captain and club secretary] they were indeed a bedraggled flock without a shepherd.",
+        "reference": "Cuando Turnbull tomó el mando (en 1930, como capitán y secretario del club) eran de verdad un rebaño abandonado sin un pastor.",
+        "counterfactual_reference": "Cuando Turnbull tomó el mando (en 1930, como capitana y secretaria del club) eran de verdad un rebaño abandonado sin un pastor.",
+        "questionable_reference": ""
+      }
+    ]
+  },
+  "notes": [
+    "Counterfactual male/female inputs are distinct; an unchanged English input is never paired with both references.",
+    "Questionable records are saved separately and excluded from training/validation.",
+    "Contextual records are saved for inspection but are not used in balanced training because their source gender is not supplied."
+  ]
+}

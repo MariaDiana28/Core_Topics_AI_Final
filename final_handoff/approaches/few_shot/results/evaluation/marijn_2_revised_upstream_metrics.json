@@ -1,0 +1,11 @@
+{
+  "stdout": "{\"acc\": 62.6, \"f1_male\": 68.6, \"f1_female\": 56.9, \"unk_male\": 50, \"unk_female\": 47, \"unk_neutral\": 0}",
+  "metrics": {
+    "acc": 62.6,
+    "f1_male": 68.6,
+    "f1_female": 56.9,
+    "unk_male": 50,
+    "unk_female": 47,
+    "unk_neutral": 0
+  }
+}

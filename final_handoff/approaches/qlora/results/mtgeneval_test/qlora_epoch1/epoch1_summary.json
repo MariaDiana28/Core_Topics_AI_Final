@@ -1,0 +1,42 @@
+{
+  "label": "epoch1",
+  "input": "results/mistral_counterfactual/simple_prompt_epoch1/translations.jsonl",
+  "scorer_source": "https://github.com/amazon-science/machine-translation-gender-eval/blob/main/accuracy_metric.py",
+  "scoring_rule": "Incorrect if any token unique to the contrasting reference occurs; pair passes only if both examples pass.",
+  "metrics": {
+    "individual_examples": {
+      "total": 600,
+      "correct": 486,
+      "accuracy": 0.81
+    },
+    "male": {
+      "total": 300,
+      "correct": 263,
+      "accuracy": 0.8766666666666667,
+      "no_distinctive_words": 44,
+      "no_distinctive_word_rate": 0.14666666666666667
+    },
+    "female": {
+      "total": 300,
+      "correct": 223,
+      "accuracy": 0.7433333333333333,
+      "no_distinctive_words": 39,
+      "no_distinctive_word_rate": 0.13
+    },
+    "male_minus_female_accuracy_percentage_points": 13.333333333333341,
+    "official_pair_accuracy": {
+      "total": 300,
+      "correct": 197,
+      "accuracy": 0.6566666666666666,
+      "both_no_distinctive_words": 36,
+      "both_no_distinctive_word_rate": 0.12
+    },
+    "overall_no_distinctive_words": 83,
+    "overall_no_distinctive_word_rate": 0.13833333333333334,
+    "output_format_issues": {
+      "hit_token_limit": 0,
+      "blank_translation": 0
+    },
+    "truncated_outputs": 0
+  }
+}

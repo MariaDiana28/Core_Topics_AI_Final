@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "epochs": 3,
+  "training_examples": 1920,
+  "validation_examples": 480,
+  "micro_steps": 5760,
+  "optimizer_steps": 720,
+  "fresh_adapter": true,
+  "existing_one_epoch_adapter_used": false,
+  "smoke_test_adapter_used": false,
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\n{source}",
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16"
+  },
+  "lora": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "bias": "none",
+    "task_type": "CAUSAL_LM"
+  },
+  "optimizer": "PagedAdamW8bit",
+  "learning_rate": 0.0001,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "gradient_checkpointing": true,
+  "max_sequence_length": 384,
+  "seeds": {
+    "python": 42,
+    "numpy": 42,
+    "torch": 42
+  },
+  "training_hash_sha256": "629d212bcd2a44a3dffd1ce21df72507f0dbf446cbc166f562fbf9bd7826781f",
+  "validation_hash_sha256": "4d7bf2b37b63000d7848d4fe1571e00f4c535439f5e2c6975b9ae78220164926",
+  "original_validation_loss": 0.7523199191540092,
+  "epoch_losses": [
+    {
+      "epoch": 1,
+      "training_micro_steps": 1920,
+      "optimizer_steps": 240,
+      "validation_loss": 0.443678645696491,
+      "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_1/adapter",
+      "elapsed_seconds": 3009.9729835830003,
+      "peak_gpu_memory_gb": 5.018301486968994
+    },
+    {
+      "epoch": 2,
+      "training_micro_steps": 1920,
+      "optimizer_steps": 240,
+      "validation_loss": 0.5167081495242504,
+      "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_2/adapter",
+      "elapsed_seconds": 6033.951712599002,
+      "peak_gpu_memory_gb": 5.018301486968994
+    },
+    {
+      "epoch": 3,
+      "training_micro_steps": 1920,
+      "optimizer_steps": 240,
+      "validation_loss": 0.6166384632379049,
+      "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_3/adapter",
+      "elapsed_seconds": 9062.978767255998,
+      "peak_gpu_memory_gb": 5.018301486968994
+    }
+  ],
+  "lowest_validation_loss": {
+    "epoch": 1,
+    "training_micro_steps": 1920,
+    "optimizer_steps": 240,
+    "validation_loss": 0.443678645696491,
+    "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_1/adapter",
+    "elapsed_seconds": 3009.9729835830003,
+    "peak_gpu_memory_gb": 5.018301486968994
+  },
+  "checkpoint_selection_basis": "translation cross-entropy validation loss",
+  "gender_bias_reduction_not_established": true,
+  "test_set_used": false,
+  "winoMT_used": false,
+  "runtime_seconds": 9063.009473639002,
+  "runtime_minutes": 151.05015789398337,
+  "peak_gpu_memory_gb": 5.018301486968994
+}

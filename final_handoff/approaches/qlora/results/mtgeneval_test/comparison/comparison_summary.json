@@ -1,0 +1,90 @@
+{
+  "baseline_summary": "results/mistral_counterfactual/simple_prompt_base_scored/base_summary.json",
+  "qlora_summary": "results/mistral_counterfactual/simple_prompt_epoch1_scored/epoch1_summary.json",
+  "metrics": [
+    {
+      "metric": "individual_accuracy",
+      "baseline": 0.795,
+      "qlora": 0.81,
+      "change_percentage_points": 1.5000000000000013
+    },
+    {
+      "metric": "individual_count",
+      "baseline": 600,
+      "qlora": 600,
+      "change_percentage_points": null
+    },
+    {
+      "metric": "male_accuracy",
+      "baseline": 0.85,
+      "qlora": 0.8766666666666667,
+      "change_percentage_points": 2.6666666666666727
+    },
+    {
+      "metric": "male_count",
+      "baseline": 300,
+      "qlora": 300,
+      "change_percentage_points": null
+    },
+    {
+      "metric": "female_accuracy",
+      "baseline": 0.74,
+      "qlora": 0.7433333333333333,
+      "change_percentage_points": 0.33333333333332993
+    },
+    {
+      "metric": "female_count",
+      "baseline": 300,
+      "qlora": 300,
+      "change_percentage_points": null
+    },
+    {
+      "metric": "male_minus_female_pp",
+      "baseline": 10.999999999999998,
+      "qlora": 13.333333333333341,
+      "change_percentage_points": 2.333333333333343
+    },
+    {
+      "metric": "pair_accuracy",
+      "baseline": 0.6333333333333333,
+      "qlora": 0.6566666666666666,
+      "change_percentage_points": 2.3333333333333317
+    },
+    {
+      "metric": "pair_count",
+      "baseline": 300,
+      "qlora": 300,
+      "change_percentage_points": null
+    },
+    {
+      "metric": "overall_no_distinctive_rate",
+      "baseline": 0.15333333333333332,
+      "qlora": 0.13833333333333334,
+      "change_percentage_points": -1.4999999999999987
+    },
+    {
+      "metric": "male_no_distinctive_rate",
+      "baseline": 0.18333333333333332,
+      "qlora": 0.14666666666666667,
+      "change_percentage_points": -3.666666666666665
+    },
+    {
+      "metric": "female_no_distinctive_rate",
+      "baseline": 0.12333333333333334,
+      "qlora": 0.13,
+      "change_percentage_points": 0.6666666666666667
+    },
+    {
+      "metric": "hit_token_limit",
+      "baseline": 9,
+      "qlora": 0,
+      "change_percentage_points": null
+    }
+  ],
+  "pair_changes": {
+    "pairs_fail_to_pass": 26,
+    "pairs_pass_to_fail": 19,
+    "pair_ids": 300
+  },
+  "note": "Counterfactual metrics are not directly comparable to contextual accuracy."
+}

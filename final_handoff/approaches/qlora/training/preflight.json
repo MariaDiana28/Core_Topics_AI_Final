@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\n{source}",
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "training_examples": 1920,
+  "validation_examples": 480,
+  "training_hash_sha256": "629d212bcd2a44a3dffd1ce21df72507f0dbf446cbc166f562fbf9bd7826781f",
+  "validation_hash_sha256": "4d7bf2b37b63000d7848d4fe1571e00f4c535439f5e2c6975b9ae78220164926",
+  "chat_template_prefix": "<s>[INST] Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\nMorgan was asked by Fey to play the role, and he believed it was right up [his] alley and it was tailor made for [him].[/INST]",
+  "first_decoded_prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\nMorgan was asked by Fey to play the role, and he believed it was right up [his] alley and it was tailor made for [him].",
+  "first_decoded_answer": "Fey le pidi\u00f3 a Morgan que interpretara el papel, y crey\u00f3 que era justo para [su] rol y que estaba hecho a medida para [\u00e9l].",
+  "first_prompt_label_count": 0,
+  "first_answer_label_count": 40,
+  "first_padding_label_count": 0,
+  "first_answer_decoded_from_labels": "Fey le pidi\u00f3 a Morgan que interpretara el papel, y crey\u00f3 que era justo para [su] rol y que estaba hecho a medida para [\u00e9l].</s>",
+  "trainable_parameters_before_lora": 0,
+  "lora": {
+    "trainable_parameters": 3407872,
+    "all_parameters": 3761770496,
+    "trainable_percent": 0.09059223585340173
+  },
+  "original_validation_loss": 0.7523199191540092
+}

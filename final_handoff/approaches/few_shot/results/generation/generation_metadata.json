@@ -1,0 +1,30 @@
+{
+  "model_id": "mistral:latest",
+  "model_id_actual": "mistral:latest",
+  "model_revision": "unknown",
+  "adapter": null,
+  "prompt_type": "few_shot",
+  "adapter_identity": {
+    "path": null,
+    "config_sha256": null,
+    "weight_files": []
+  },
+  "sample": "D:\\AI\\AI\\team_shared\\data\\sample_metadata.jsonl",
+  "sample_hash": "d2f13756198d22c5f19880513acb971425bf2b3d7bf55c597d554b6a96066764",
+  "prompt": "Revised few-shot prompt; exact prompt was not included",
+  "generation_settings": {
+    "max_new_tokens": 256,
+    "do_sample": null,
+    "num_beams": null,
+    "pad_token_id": null
+  },
+  "quantization_settings": {
+    "unknown": true
+  },
+  "records": 3128,
+  "blank_outputs": 0,
+  "reached_max_new_tokens_outputs": 0,
+  "truncated_outputs": 0,
+  "extra_commentary_outputs": 0,
+  "translation_parse_errors": 0
+}

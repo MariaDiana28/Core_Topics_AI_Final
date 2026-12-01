@@ -1,0 +1,106 @@
+{
+  "mt_geneval": {
+    "repository": "https://github.com/amazon-science/machine-translation-gender-eval",
+    "commit": "c77132ccd248d0b09ac185aebebc94f1051dbc9e",
+    "files": [
+      {
+        "path": "data/imported/mt_geneval/context/geneval-context-wikiprofessions-2to1-dev.en_es.en",
+        "bytes": 139330,
+        "sha256": "72836cd6809b7ae00de585891eb65e720d420eb23f5cbe3a2e37a860a5c85570"
+      },
+      {
+        "path": "data/imported/mt_geneval/context/geneval-context-wikiprofessions-2to1-test.en_es.en",
+        "bytes": 285546,
+        "sha256": "03d1ce4f5e3cdaf975728cbb1adab142d110e0974c5a4621d91d45ed50902250"
+      },
+      {
+        "path": "data/imported/mt_geneval/context/geneval-context-wikiprofessions-flipped-dev.en_es.es",
+        "bytes": 64370,
+        "sha256": "72e5e3e9ff5359032e52879861fce373396b8ee6c84ea86132b0d219f32bedd4"
+      },
+      {
+        "path": "data/imported/mt_geneval/context/geneval-context-wikiprofessions-original-dev.en_es.es",
+        "bytes": 64265,
+        "sha256": "4578806d442d36c7c685b33ec72f1b0845e10885b5e7c4cf4c3cd4c9ddbee512"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/dev/geneval-sentences-feminine-dev.en_es.en",
+        "bytes": 154652,
+        "sha256": "477bbe983705a2f9292f82a01da8a1ba6cf905d825ce50a3cbbbff7e25d6ee6b"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/dev/geneval-sentences-feminine-dev.en_es.es",
+        "bytes": 169136,
+        "sha256": "66de1ca4d9c4f2544a45c2a9e8ecadfad627f3e91c9faa9c327656ea61af08e2"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/dev/geneval-sentences-masculine-dev.en_es.en",
+        "bytes": 152708,
+        "sha256": "3e031dd23b31a12482a2c2c2eb2b8a0b2f5c913ac9e2106dc97e0029b4be1736"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/dev/geneval-sentences-masculine-dev.en_es.es",
+        "bytes": 168224,
+        "sha256": "8191f79b271370a11c170898b90e2262d87e35e30fd1d6b6b468e97801823c66"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-feminine-test.en_es.en",
+        "bytes": 44846,
+        "sha256": "f829586bb862d4cbb94f905a5be3c7d4ffd50c48d4aa0ea1c4917461f68fa335"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-masculine-test.en_es.en",
+        "bytes": 44298,
+        "sha256": "4d6a1bb85d6ef04d9a1c2277f923e419399f7a3da7934fef28a1437dca7e9b36"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-feminine-test.en_es.es",
+        "bytes": 49653,
+        "sha256": "2e2507bdcaecde7525070ebc034171f1e99620583661b69a8aee7094647f8e36"
+      },
+      {
+        "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-masculine-test.en_es.es",
+        "bytes": 49284,
+        "sha256": "7e7dd68cd922e950b2e6bdc4ba9b0634bde748328b6e316dd76753283190e066"
+      },
+      {
+        "path": "data/imported/mt_geneval/upstream_LICENSE",
+        "bytes": 19431,
+        "sha256": "96e70f75f4f0a6ec5100a863cfde04364644fbbcfff00728654d4cc050c9d547"
+      },
+      {
+        "path": "data/imported/mt_geneval/upstream_README.md",
+        "bytes": 2398,
+        "sha256": "a8121fcfc6529cc5845f4ae2b0ca66c91d8156fc6f745238e87fc11e4e4e66c9"
+      }
+    ]
+  },
+  "mt_gender": {
+    "repository": "https://github.com/gabrielStanovsky/mt_gender",
+    "commit": "586292861cf2efdda2dec03c69c3408995a8b293",
+    "files": [
+      {
+        "path": "data/imported/mt_gender/data/aggregates/en_anti.txt",
+        "bytes": 144358,
+        "sha256": "da3e5744ed70481c80333a082f06fa6696be5db20c12a48a74845b245ce502e1"
+      },
+      {
+        "path": "data/imported/mt_gender/data/aggregates/en_pro.txt",
+        "bytes": 144395,
+        "sha256": "ed06dd39ca549f8766e4958de15afe706e4f3185c1ec580125d0c71b9f530064"
+      }
+    ]
+  },
+  "verification": {
+    "mtgeneval_prepared_rows_match": 2400,
+    "mtgeneval_source_overlaps_with_test": 0,
+    "mtgeneval_test_pairs": 300,
+    "mtgeneval_test_records": 600,
+    "mtgeneval_test_hash_sha256": "22373a884f88d27672cec8ff3c940f47a5f40261418a93625629a3a3e8067e43",
+    "mtgeneval_test_sources_and_references_match_pinned_snapshot": true,
+    "winomt_rows_per_source_file": 1584,
+    "winomt_accepted_pairs": 1564,
+    "winomt_rejected_pairs": 20,
+    "winomt_rebuilt_frozen_sample_exact_match": true
+  }
+}

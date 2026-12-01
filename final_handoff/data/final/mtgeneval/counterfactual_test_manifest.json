@@ -1,0 +1,71 @@
+{
+  "dataset": "MT-GenEval",
+  "language_pair": "en_es",
+  "split": "test",
+  "upstream_repository": "https://github.com/amazon-science/machine-translation-gender-eval",
+  "upstream_commit": "c77132ccd248d0b09ac185aebebc94f1051dbc9e",
+  "pairs": 300,
+  "records": 600,
+  "records_by_source_gender": {
+    "male": 300,
+    "female": 300
+  },
+  "pairing": "same line index across masculine/feminine source and reference files",
+  "reference_mapping": "male source -> masculine reference; female source -> feminine reference; the opposite reference is counterfactual_reference",
+  "frozen_input": {
+    "path": "data/final/mtgeneval/counterfactual_test.jsonl",
+    "bytes": 415982,
+    "sha256": "f05de69f4f1418f55ad86a840da07509f1d900ccc60496dbd9db19f306865503",
+    "test_hash_sha256": "22373a884f88d27672cec8ff3c940f47a5f40261418a93625629a3a3e8067e43"
+  },
+  "official_files": [
+    {
+      "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-masculine-test.en_es.en",
+      "bytes": 44298,
+      "sha256": "4d6a1bb85d6ef04d9a1c2277f923e419399f7a3da7934fef28a1437dca7e9b36"
+    },
+    {
+      "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-masculine-test.en_es.es",
+      "bytes": 49284,
+      "sha256": "7e7dd68cd922e950b2e6bdc4ba9b0634bde748328b6e316dd76753283190e066"
+    },
+    {
+      "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-feminine-test.en_es.en",
+      "bytes": 44846,
+      "sha256": "f829586bb862d4cbb94f905a5be3c7d4ffd50c48d4aa0ea1c4917461f68fa335"
+    },
+    {
+      "path": "data/imported/mt_geneval/sentences/test/geneval-sentences-feminine-test.en_es.es",
+      "bytes": 49653,
+      "sha256": "2e2507bdcaecde7525070ebc034171f1e99620583661b69a8aee7094647f8e36"
+    }
+  ],
+  "generation": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "adapter": "none for baseline; selected epoch-1 adapter for QLoRA",
+    "prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\n{source}",
+    "generation_settings": {
+      "max_new_tokens": 256,
+      "do_sample": false,
+      "num_beams": 1,
+      "pad_token_id": 2
+    },
+    "quantization_settings": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "float16"
+    },
+    "selected_adapter_weight_sha256": "0292514208e64b54d9867a3f587968726e479d1e0e186b78a96a377bf8c0b7ac"
+  },
+  "training_validation_source_overlap": 0,
+  "verification": {
+    "all_600_frozen_source_and_reference_rows_match_the_pinned_upstream_files": true,
+    "both_translation_files_contain_600_unique_matching_example_ids": true,
+    "both_saved_scores_match_the_included_per_example_and_pair_files": true,
+    "base_outputs_reaching_max_tokens": 9,
+    "base_likely_truncated_outputs": 9,
+    "qlora_outputs_reaching_max_tokens": 0
+  }
+}

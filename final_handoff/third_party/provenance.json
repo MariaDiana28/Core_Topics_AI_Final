@@ -1,0 +1,150 @@
+{
+  "mt_gender_upstream_commit": "586292861cf2efdda2dec03c69c3408995a8b293",
+  "fast_align_commit": "cab1e9aac8d3bb02ff5ae58218d8d225a039fa11",
+  "adapted_mt_gender_files": [
+    {
+      "path": "third_party/mt_gender/adapted/LICENSE",
+      "bytes": 1095,
+      "sha256": "111be4a82f946f4917582601c876f10d19b6e1fe59c225c1c14533a96429689c"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/__init__.py",
+      "bytes": 96,
+      "sha256": "bd07b3b0bcb271beb204aea640c8556738d718e3c9f066954715f93ae16bc817"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/evaluate.py",
+      "bytes": 4212,
+      "sha256": "c4e9310b4db69350650c764bd5c5d4ea069f3f33af9a6ed02b6c236a7e4d6ee2"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/languages/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/languages/spacy_support.py",
+      "bytes": 2467,
+      "sha256": "324ef812fdd2c2355184a8f933fcef834ccbbe5600c3a53207a134ae564d1b06"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/languages/util.py",
+      "bytes": 2900,
+      "sha256": "267b52dbc9aefd4e1f9ef88a105a89ffd17155f38aecf4b91114b1fc2397e8b2"
+    },
+    {
+      "path": "third_party/mt_gender/adapted/src/load_alignments.py",
+      "bytes": 5837,
+      "sha256": "9dade7b57c59b2719f8292fb100d1308a9aacb2928ce67f9316c71ce9d10af6d"
+    }
+  ],
+  "upstream_mt_gender_files": [
+    {
+      "path": "third_party/mt_gender/upstream/LICENSE",
+      "bytes": 1074,
+      "sha256": "a1c44193a0fcc4d4e0fe3c092e60ae0d13bbdff9fce2f5e51967ec67bbc1b18d"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/README.md",
+      "bytes": 2703,
+      "sha256": "31b7f8d814d2f76491ea49b5bf98933d746edc100978191e06109d79f75b2554"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/src/evaluate.py",
+      "bytes": 3855,
+      "sha256": "8f420e7e90a32ee65533052fae9ec8ec6ce8ec9c433ddced92c32119ad7632dc"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/src/languages/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/src/languages/spacy_support.py",
+      "bytes": 2263,
+      "sha256": "ea7d871bd4b775c056c2af421724d096d8e0dc314958d4a261c7c73cc8c4cf3a"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/src/languages/util.py",
+      "bytes": 2834,
+      "sha256": "47235f598e9e5481474a74bde742230410683d123c4eb8c28d1b9ab1e9496520"
+    },
+    {
+      "path": "third_party/mt_gender/upstream/src/load_alignments.py",
+      "bytes": 6483,
+      "sha256": "25ef4d0453005f1e20b3749e133b115318c8d727edb352d6d352d45a8cbaf58b"
+    }
+  ],
+  "fast_align_files": [
+    {
+      "path": "third_party/fast_align/CMakeLists.txt",
+      "bytes": 669,
+      "sha256": "ed633aa9f603a46e6c9d6cf4c7d5a9d0761eda464265c10e936cd67cf4f47b03"
+    },
+    {
+      "path": "third_party/fast_align/LICENSE.txt",
+      "bytes": 10353,
+      "sha256": "1d5afc26765f4da03ed7605f2944198b985dac1ddac0ec0b5ace57fe06b94330"
+    },
+    {
+      "path": "third_party/fast_align/README.md",
+      "bytes": 3139,
+      "sha256": "8c6506b5ee72cdbfb48955eada82d70a3722a53c983dd03a9527fd39cbca67e0"
+    },
+    {
+      "path": "third_party/fast_align/src/alignment_io.cc",
+      "bytes": 2689,
+      "sha256": "2a0a4e50400df41ee0db2e3866cba146af1796ec43363d55675d2472b1cc80c0"
+    },
+    {
+      "path": "third_party/fast_align/src/alignment_io.h",
+      "bytes": 1260,
+      "sha256": "3e3d2a9cd05840d7b88b6b3376b9ab8c4e2ea04e1a673b309347f188960fa94d"
+    },
+    {
+      "path": "third_party/fast_align/src/array2d.h",
+      "bytes": 4758,
+      "sha256": "4ff439c74f50476a07f3b15059148dc5be6bcdf8ed8738d2baa18e6c5da8a3f3"
+    },
+    {
+      "path": "third_party/fast_align/src/atools.cc",
+      "bytes": 11954,
+      "sha256": "fe148aac4a9029f9fb7958445bfbc266c53d3fd7928c646b72016227c7dc2faa"
+    },
+    {
+      "path": "third_party/fast_align/src/corpus.h",
+      "bytes": 1716,
+      "sha256": "4157651689b4dc8404e40daf858cf96ca4e2d9e9f0e618cc9d9ee4261f02194d"
+    },
+    {
+      "path": "third_party/fast_align/src/da.h",
+      "bytes": 3224,
+      "sha256": "b0237f4d1db0df4fe913968cc0eb2c72cca37112fffd555f0205692bd66af788"
+    },
+    {
+      "path": "third_party/fast_align/src/fast_align.cc",
+      "bytes": 17852,
+      "sha256": "b2ff1e53bab79b3d146bac362aa83c22e783a22602dea78a3f4a9b07528f235b"
+    },
+    {
+      "path": "third_party/fast_align/src/hashtables.h",
+      "bytes": 464,
+      "sha256": "cd2ab046eeddbddbccbdbb4cb3e6253f78a93371246d637b5378a37c937abdf2"
+    },
+    {
+      "path": "third_party/fast_align/src/port.h",
+      "bytes": 1328,
+      "sha256": "060b92159e8b6770f19988b49b3326fa84dfac6b0d948d714855dea758ee0b1f"
+    },
+    {
+      "path": "third_party/fast_align/src/ttables.cc",
+      "bytes": 518,
+      "sha256": "f51b7d127818d8317ba6948ce1b8e3ca597b724ad9d430296273dce09a63b02e"
+    },
+    {
+      "path": "third_party/fast_align/src/ttables.h",
+      "bytes": 5555,
+      "sha256": "fd9f873fea1b3ae16a2d2fafab1fe934d4eb03b626b74f26f66528bdc825536f"
+    }
+  ]
+}

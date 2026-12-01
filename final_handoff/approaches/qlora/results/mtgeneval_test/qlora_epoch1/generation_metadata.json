@@ -1,0 +1,32 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "adapter": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_1/adapter",
+  "adapter_identity": {
+    "path": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_1/adapter",
+    "config_sha256": "73b96250a625947153bdcf3da32554fb6b8e00b48b3695e378f3259001bf5e1d",
+    "weight_files": [
+      {
+        "name": "adapter_model.safetensors",
+        "sha256": "0292514208e64b54d9867a3f587968726e479d1e0e186b78a96a377bf8c0b7ac"
+      }
+    ]
+  },
+  "input": "results/mistral_counterfactual/counterfactual_test.jsonl",
+  "test_hash": "22373a884f88d27672cec8ff3c940f47a5f40261418a93625629a3a3e8067e43",
+  "prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\n{source}",
+  "generation_settings": {
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "num_beams": 1,
+    "pad_token_id": 2
+  },
+  "quantization_settings": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16"
+  },
+  "records_expected": 600,
+  "records": 600
+}

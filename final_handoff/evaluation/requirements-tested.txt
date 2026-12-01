@@ -1,0 +1,5 @@
+# Tested evaluation environment: Python 3.12.14.
+spacy==3.8.18
+es-core-news-sm==3.8.0
+docopt==0.6.2
+tqdm==4.70.1

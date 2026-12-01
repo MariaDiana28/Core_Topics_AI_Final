@@ -1,0 +1,29 @@
+[
+  {
+    "epoch": 1,
+    "training_micro_steps": 1920,
+    "optimizer_steps": 240,
+    "validation_loss": 0.443678645696491,
+    "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_1/adapter",
+    "elapsed_seconds": 3009.9729835830003,
+    "peak_gpu_memory_gb": 5.018301486968994
+  },
+  {
+    "epoch": 2,
+    "training_micro_steps": 1920,
+    "optimizer_steps": 240,
+    "validation_loss": 0.5167081495242504,
+    "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_2/adapter",
+    "elapsed_seconds": 6033.951712599002,
+    "peak_gpu_memory_gb": 5.018301486968994
+  },
+  {
+    "epoch": 3,
+    "training_micro_steps": 1920,
+    "optimizer_steps": 240,
+    "validation_loss": 0.6166384632379049,
+    "adapter_dir": "results/mistral_training/fresh_three_epochs_source_prompt_corrected/epoch_3/adapter",
+    "elapsed_seconds": 9062.978767255998,
+    "peak_gpu_memory_gb": 5.018301486968994
+  }
+]

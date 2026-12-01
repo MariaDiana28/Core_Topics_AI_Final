@@ -1,0 +1,8 @@
+# Tested generation environment: Python 3.12.14, CUDA PyTorch build cu124.
+# Install the CUDA-compatible PyTorch wheel appropriate for the host.
+torch==2.6.0
+transformers==4.57.6
+bitsandbytes==0.45.5
+peft==0.21.3
+accelerate==1.16.0
+huggingface-hub==0.36.0
